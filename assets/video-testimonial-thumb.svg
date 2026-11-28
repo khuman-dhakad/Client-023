@@ -14,7 +14,7 @@
   <path d="M311 156l26 16-26 16z" fill="#FFFFFF"/>
 
   <!-- Caption Overlay -->
-  <text x="320" y="242" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#F6F5F1">“How we lowered CPL to $[X.XX] in [XX] days”</text>
+  <text x="320" y="242" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#F6F5F1">“How we lowered CPL to ₹92 in 30 days”</text>
   <text x="320" y="266" text-anchor="middle" font-family="monospace" font-size="11" fill="#A9B3C2">[Embed YouTube / Vimeo / Loom / MP4 client or student video here]</text>
 
   <!-- Bottom Player Scrubber -->

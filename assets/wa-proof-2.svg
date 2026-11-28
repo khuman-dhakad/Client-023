@@ -16,7 +16,7 @@
   <!-- Incoming Message 1 -->
   <rect x="16" y="100" width="258" height="72" rx="14" fill="#F0F2F5"/>
   <text x="28" y="122" font-family="sans-serif" font-size="12" fill="#111315">Bhai! Just closed my first</text>
-  <text x="28" y="140" font-family="sans-serif" font-size="12" fill="#111315">retainer client for [$XXX]/mo</text>
+  <text x="28" y="140" font-family="sans-serif" font-size="12" fill="#111315">retainer client for ₹25,000/mo</text>
   <text x="28" y="158" font-family="sans-serif" font-size="12" fill="#111315">using the Module 04 script.</text>
 
   <!-- Outgoing Reply -->
