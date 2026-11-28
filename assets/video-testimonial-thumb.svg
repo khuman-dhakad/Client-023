@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Sample video testimonial player placeholder">
+  <rect width="640" height="360" fill="#14181F"/>
+  <!-- Subtle Grid / Studio Frame -->
+  <rect x="20" y="20" width="600" height="320" rx="6" fill="#1B212B" stroke="#2D3646"/>
+  <!-- Top Tag -->
+  <rect x="36" y="36" width="174" height="24" rx="4" fill="#0A4BF2"/>
+  <text x="123" y="52" text-anchor="middle" font-family="monospace" font-size="11" font-weight="600" fill="#FFFFFF">VIDEO TESTIMONIAL SLOT</text>
+  <!-- Duration Badge -->
+  <rect x="546" y="36" width="56" height="24" rx="4" fill="#111315"/>
+  <text x="574" y="52" text-anchor="middle" font-family="monospace" font-size="11" fill="#F6F5F1">01:42</text>
+
+  <!-- Play Button -->
+  <circle cx="320" cy="172" r="36" fill="#0A4BF2"/>
+  <path d="M311 156l26 16-26 16z" fill="#FFFFFF"/>
+
+  <!-- Caption Overlay -->
+  <text x="320" y="242" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#F6F5F1">“How we lowered CPL to $[X.XX] in [XX] days”</text>
+  <text x="320" y="266" text-anchor="middle" font-family="monospace" font-size="11" fill="#A9B3C2">[Embed YouTube / Vimeo / Loom / MP4 client or student video here]</text>
+
+  <!-- Bottom Player Scrubber -->
+  <rect x="36" y="308" width="568" height="4" rx="2" fill="#2D3646"/>
+  <rect x="36" y="308" width="160" height="4" rx="2" fill="#0A4BF2"/>
+</svg>

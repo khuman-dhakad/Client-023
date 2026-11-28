@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="440" viewBox="0 0 360 440" role="img" aria-label="Sample Messenger student win screenshot placeholder">
+  <!-- Messenger Background -->
+  <rect width="360" height="440" fill="#FFFFFF"/>
+
+  <!-- Messenger Top Header -->
+  <rect width="360" height="58" fill="#FFFFFF"/>
+  <line x1="0" y1="58" x2="360" y2="58" stroke="#E4E6EB"/>
+  <circle cx="34" cy="29" r="16" fill="#E3EBFF"/>
+  <text x="34" y="34" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0A4BF2">ST</text>
+  <text x="60" y="26" font-family="sans-serif" font-size="14" font-weight="600" fill="#111315">[Student Name]</text>
+  <text x="60" y="42" font-family="sans-serif" font-size="11" fill="#4E555E">Active now · Mentorship</text>
+
+  <!-- Date Pill -->
+  <text x="180" y="84" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="600" fill="#65676B">SAMPLE STUDENT UPDATE</text>
+
+  <!-- Incoming Message 1 -->
+  <rect x="16" y="100" width="258" height="72" rx="14" fill="#F0F2F5"/>
+  <text x="28" y="122" font-family="sans-serif" font-size="12" fill="#111315">Bhai! Just closed my first</text>
+  <text x="28" y="140" font-family="sans-serif" font-size="12" fill="#111315">retainer client for [$XXX]/mo</text>
+  <text x="28" y="158" font-family="sans-serif" font-size="12" fill="#111315">using the Module 04 script.</text>
+
+  <!-- Outgoing Reply -->
+  <rect x="104" y="186" width="240" height="54" rx="14" fill="#0A4BF2"/>
+  <text x="118" y="208" font-family="sans-serif" font-size="12" fill="#FFFFFF">Awesome work! Send me their</text>
+  <text x="118" y="226" font-family="sans-serif" font-size="12" fill="#FFFFFF">offer so we plan the creatives.</text>
+
+  <!-- Incoming Message 2 -->
+  <rect x="16" y="254" width="244" height="54" rx="14" fill="#F0F2F5"/>
+  <text x="28" y="276" font-family="sans-serif" font-size="12" fill="#111315">Sending now—thank you for</text>
+  <text x="28" y="294" font-family="sans-serif" font-size="12" fill="#111315">reviewing my audit deck!</text>
+
+  <!-- Bottom Input Bar Mockup -->
+  <line x1="0" y1="388" x2="360" y2="388" stroke="#E4E6EB"/>
+  <rect x="14" y="398" width="292" height="32" rx="16" fill="#F0F2F5"/>
+  <text x="28" y="418" font-family="monospace" font-size="10" fill="#4E555E">[Replace with real chat screenshot]</text>
+  <circle cx="328" cy="414" r="14" fill="#0A4BF2"/>
+  <path d="M323 409l11 5-11 5 2-5z" fill="#FFFFFF"/>
+</svg>
