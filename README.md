@@ -23,5 +23,8 @@ Placeholder SVGs currently live in `assets/` so there are no broken images:
 - **Forms (Netlify Forms or Formspree):**
   - **Netlify Forms:** Already configured with `data-netlify="true"` on both `#checklist` and `#contact` forms. Deploy to Netlify and submissions appear in your Netlify dashboard.
   - **Formspree:** Remove `data-netlify="true"` and set `action="https://formspree.io/f/YOUR_FORM_ID"` on each `<form>`.
-
+  - 
+## 4. Deploying to Netlify or Vercel
+- **Netlify:** Drag and drop this folder into Netlify Drop, or connect the Git repository with build command *(none)* and publish directory `.`.
+- **Vercel:** Run `npx vercel` in this folder or import the Git repository as a static site (`Other` preset, output directory `.`).
 
